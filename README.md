@@ -1,4 +1,4 @@
-<h1 align="center">Привет! Я Олимжон 👋 aka CyberLab 🦉</h1>
+<h1 align="center">Привет! Я Олимжон 👋 CyberLab 🦉</h1>
 
 <p align="center">🛡️ <b>Web Application Security &amp; Penetration Testing</b></p>
 
