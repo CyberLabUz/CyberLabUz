@@ -38,7 +38,8 @@ Burp Suite · Nmap · SQLmap · Wireshark · Metasploit · Git
 ### 📂 Проекты
 - **[security-writeups](https://github.com/CyberLabUz/security-writeups)** — мои разборы находок и лаб
 - **[techvision-lab](https://github.com/CyberLabUz/techvision-lab)** — многонодовый пентест-лаб (OSCP/OSEP)
-- **ai-doctor** — USB-диагностика ПК (WinPE + AI)
+- **[server-room-monitor](https://github.com/CyberLabUz/server-room-monitor)** — мониторинг серверной 24/7 (датчики → Prometheus → сайт + Telegram-бот)
+- **[ai-doctor](https://github.com/CyberLabUz/ai-doctor)** — USB-диагностика ПК (WinPE + AI)
 
 ### 📫 Связь
 - Telegram-канал: **[t.me/CyberLabz](https://t.me/CyberLabz)**
